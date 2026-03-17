@@ -334,10 +334,8 @@
         <note>Localized versions of Info.plist keys</note>
       </trans-unit>
       <trans-unit id="NSHumanReadableCopyright" xml:space="preserve">
-        <source>Copyright © 2005-2025 Nathan Cosgray.
-
-Cuppa uses Weblate for translations.</source>
-        <target state="translated">Copyright © 2005-2025 Nathan Cosgray.
+        <source>Copyright © 2005-2026 Nathan Cosgray.</source>
+        <target state="needs-translation">Copyright © 2005-2025 Nathan Cosgray.
 
 Cuppa uses Weblate for translations.</target>
         <note>Copyright (human-readable)</note>
