@@ -307,6 +307,7 @@
       </trans-unit>
       <trans-unit id="Og3-wg-ENb.title" xml:space="preserve">
         <source>Table View Cell</source>
+        <target state="translated">Ячейка таблицы</target>
         <note>Class = "NSTextFieldCell"; title = "Table View Cell"; ObjectID = "Og3-wg-ENb";</note>
       </trans-unit>
       <trans-unit id="fku-RV-THJ.title" xml:space="preserve">
@@ -321,6 +322,7 @@
       </trans-unit>
       <trans-unit id="jFs-x2-NcI.title" xml:space="preserve">
         <source>Text Cell</source>
+        <target state="translated">Текстовая ячейка</target>
         <note>Class = "NSTextFieldCell"; title = "Text Cell"; ObjectID = "jFs-x2-NcI";</note>
       </trans-unit>
     </body>
@@ -458,6 +460,7 @@
       </trans-unit>
       <trans-unit id="Settings..." xml:space="preserve">
         <source>Settings...</source>
+        <target state="translated">Настройки...</target>
         <note>No comment provided by engineer.</note>
       </trans-unit>
       <trans-unit id="The Cuppa timer is still active for another %s.&#10;&#10;Do you really want to quit?" xml:space="preserve">
