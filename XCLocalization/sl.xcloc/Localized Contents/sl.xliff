@@ -47,7 +47,7 @@
       </trans-unit>
       <trans-unit id="129.title" xml:space="preserve">
         <source>Preferences...</source>
-        <target state="translated">Nastavitve ...</target>
+        <target state="translated">Možnosti ...</target>
         <note>Class = "NSMenuItem"; title = "Preferences..."; ObjectID = "129";</note>
       </trans-unit>
       <trans-unit id="130.title" xml:space="preserve">
@@ -320,6 +320,14 @@
         <target state="translated">Govorno opozorilo</target>
         <note>Class = "NSButtonCell"; title = "Speak alert"; ObjectID = "gbr-1q-BI3";</note>
       </trans-unit>
+      <trans-unit id="Og3-wg-ENb.title" xml:space="preserve">
+        <source>Table View Cell</source>
+        <target state="translated">Celica pogleda tabele</target>
+      </trans-unit>
+      <trans-unit id="jFs-x2-NcI.title" xml:space="preserve">
+        <source>Text Cell</source>
+        <target state="translated">Besedilna celica</target>
+      </trans-unit>
     </body>
   </file>
   <file original="en.lproj/InfoPlist.strings" source-language="en" target-language="sl" datatype="plaintext">
@@ -344,9 +352,7 @@
       </trans-unit>
       <trans-unit id="NSHumanReadableCopyright" xml:space="preserve">
         <source>Copyright © 2005-2026 Nathan Cosgray.</source>
-        <target state="needs-translation">Avtorske pravice © 2005–2025 Nathan Cosgray.
-
-Cuppa uporablja Weblate za prevajanje.</target>
+        <target state="translated">Avtorske pravice © 2005–2026 Nathan Cosgray.</target>
         <note>Copyright (human-readable)</note>
       </trans-unit>
     </body>
@@ -438,7 +444,7 @@ Cuppa uporablja Weblate za prevajanje.</target>
       </trans-unit>
       <trans-unit id="Preferences..." xml:space="preserve">
         <source>Preferences...</source>
-        <target state="translated">Nastavitve ...</target>
+        <target state="translated">Možnosti ...</target>
         <note>No comment provided by engineer.</note>
       </trans-unit>
       <trans-unit id="Quick Timer..." xml:space="preserve">
@@ -479,6 +485,10 @@ Ali res želiš zapreti aplikacijo?</target>
         <source>Yes</source>
         <target state="translated">Da</target>
         <note>No comment provided by engineer.</note>
+      </trans-unit>
+      <trans-unit id="Settings..." xml:space="preserve">
+        <source>Settings...</source>
+        <target state="translated">Nastavitve ...</target>
       </trans-unit>
     </body>
   </file>
