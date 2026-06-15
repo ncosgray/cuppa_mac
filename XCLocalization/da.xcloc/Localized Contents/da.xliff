@@ -82,7 +82,7 @@
       </trans-unit>
       <trans-unit id="154.title" xml:space="preserve">
         <source>Find...</source>
-        <target>Find...</target>
+        <target state="translated">Søg...</target>
         <note>Class = "NSMenuItem"; title = "Find..."; ObjectID = "154";</note>
       </trans-unit>
       <trans-unit id="155.title" xml:space="preserve">
@@ -102,7 +102,7 @@
       </trans-unit>
       <trans-unit id="159.title" xml:space="preserve">
         <source>Find</source>
-        <target>Find</target>
+        <target state="translated">Søgning</target>
         <note>Class = "NSMenu"; title = "Find"; ObjectID = "159";</note>
       </trans-unit>
       <trans-unit id="160.title" xml:space="preserve">
@@ -137,7 +137,7 @@
       </trans-unit>
       <trans-unit id="168.title" xml:space="preserve">
         <source>Find</source>
-        <target>Find</target>
+        <target state="translated">Søg</target>
         <note>Class = "NSMenuItem"; title = "Find"; ObjectID = "168";</note>
       </trans-unit>
       <trans-unit id="169.title" xml:space="preserve">
@@ -398,7 +398,7 @@
       </trans-unit>
       <trans-unit id="English Breakfast" xml:space="preserve">
         <source>English Breakfast</source>
-        <target>English Breakfast</target>
+        <target state="translated">Engelsk Breakfast-te</target>
         <note>No comment provided by engineer.</note>
       </trans-unit>
       <trans-unit id="Green Tea" xml:space="preserve">
