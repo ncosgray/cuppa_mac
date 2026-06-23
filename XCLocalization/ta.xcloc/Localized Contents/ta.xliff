@@ -2,11 +2,12 @@
 <xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.2" xsi:schemaLocation="urn:oasis:names:tc:xliff:document:1.2 http://docs.oasis-open.org/xliff/v1.2/os/xliff-core-1.2-strict.xsd">
   <file original="Base.lproj/MainMenu.xib" source-language="en" target-language="ta" datatype="plaintext">
     <header>
-      <tool tool-id="com.apple.dt.xcode" tool-name="Xcode" tool-version="15.1" build-num="15C65"></tool>
+      <tool tool-id="com.apple.dt.xcode" tool-name="Xcode" tool-version="15.1" build-num="15C65"/>
     </header>
     <body>
       <trans-unit id="5Qf-No-6KB.title" xml:space="preserve">
         <source>Additional settings for Cuppa alerts can be found in System Preferences &gt; Notifications.</source>
+        <target state="translated">கூடுதல் அமைப்புகளை கணினி அமைப்புகள் &gt; அறிவிப்புகள் &gt; கப்பா.</target>
         <note>Class = "NSTextFieldCell"; title = "Additional settings for Cuppa alerts can be found in System Preferences &gt; Notifications."; ObjectID = "5Qf-No-6KB";</note>
       </trans-unit>
       <trans-unit id="29.title" xml:space="preserve">
@@ -23,182 +24,227 @@
       </trans-unit>
       <trans-unit id="58.title" xml:space="preserve">
         <source>About Cuppa</source>
+        <target state="translated">கப்பாவைப் பற்றி</target>
         <note>Class = "NSMenuItem"; title = "About Cuppa"; ObjectID = "58";</note>
       </trans-unit>
       <trans-unit id="103.title" xml:space="preserve">
         <source>Help</source>
+        <target state="translated">உதவி</target>
         <note>Class = "NSMenuItem"; title = "Help"; ObjectID = "103";</note>
       </trans-unit>
       <trans-unit id="106.title" xml:space="preserve">
         <source>Help</source>
+        <target state="translated">உதவி</target>
         <note>Class = "NSMenu"; title = "Help"; ObjectID = "106";</note>
       </trans-unit>
       <trans-unit id="111.title" xml:space="preserve">
         <source>Cuppa Help</source>
+        <target state="translated">கப்பா உதவி</target>
         <note>Class = "NSMenuItem"; title = "Cuppa Help"; ObjectID = "111";</note>
       </trans-unit>
       <trans-unit id="129.title" xml:space="preserve">
         <source>Preferences...</source>
+        <target state="translated">விருப்பத்தேர்வுகள்...</target>
         <note>Class = "NSMenuItem"; title = "Preferences..."; ObjectID = "129";</note>
       </trans-unit>
       <trans-unit id="130.title" xml:space="preserve">
         <source>Services</source>
+        <target state="translated">சேவைகள்</target>
         <note>Class = "NSMenu"; title = "Services"; ObjectID = "130";</note>
       </trans-unit>
       <trans-unit id="131.title" xml:space="preserve">
         <source>Services</source>
+        <target state="translated">சேவைகள்</target>
         <note>Class = "NSMenuItem"; title = "Services"; ObjectID = "131";</note>
       </trans-unit>
       <trans-unit id="134.title" xml:space="preserve">
         <source>Hide Cuppa</source>
+        <target state="translated">கப்பாவை மறை</target>
         <note>Class = "NSMenuItem"; title = "Hide Cuppa"; ObjectID = "134";</note>
       </trans-unit>
       <trans-unit id="136.title" xml:space="preserve">
         <source>Quit Cuppa</source>
+        <target state="translated">கப்பாவை விடுங்கள்</target>
         <note>Class = "NSMenuItem"; title = "Quit Cuppa"; ObjectID = "136";</note>
       </trans-unit>
       <trans-unit id="145.title" xml:space="preserve">
         <source>Hide Others</source>
+        <target state="translated">மற்றவை மறை</target>
         <note>Class = "NSMenuItem"; title = "Hide Others"; ObjectID = "145";</note>
       </trans-unit>
       <trans-unit id="150.title" xml:space="preserve">
         <source>Show All</source>
+        <target state="translated">அனைத்தையும் காட்டு</target>
         <note>Class = "NSMenuItem"; title = "Show All"; ObjectID = "150";</note>
       </trans-unit>
       <trans-unit id="154.title" xml:space="preserve">
         <source>Find...</source>
+        <target state="translated">கண்டுபிடி...</target>
         <note>Class = "NSMenuItem"; title = "Find..."; ObjectID = "154";</note>
       </trans-unit>
       <trans-unit id="155.title" xml:space="preserve">
         <source>Scroll to Selection</source>
+        <target state="translated">தேர்வுக்கு உருட்டவும்</target>
         <note>Class = "NSMenuItem"; title = "Scroll to Selection"; ObjectID = "155";</note>
       </trans-unit>
       <trans-unit id="157.title" xml:space="preserve">
         <source>Copy</source>
+        <target state="translated">நகலெடு</target>
         <note>Class = "NSMenuItem"; title = "Copy"; ObjectID = "157";</note>
       </trans-unit>
       <trans-unit id="158.title" xml:space="preserve">
         <source>Undo</source>
+        <target state="translated">செயல்தவிர்</target>
         <note>Class = "NSMenuItem"; title = "Undo"; ObjectID = "158";</note>
       </trans-unit>
       <trans-unit id="159.title" xml:space="preserve">
         <source>Find</source>
+        <target state="translated">கண்டுபிடி</target>
         <note>Class = "NSMenu"; title = "Find"; ObjectID = "159";</note>
       </trans-unit>
       <trans-unit id="160.title" xml:space="preserve">
         <source>Cut</source>
+        <target state="translated">வெட்டு</target>
         <note>Class = "NSMenuItem"; title = "Cut"; ObjectID = "160";</note>
       </trans-unit>
       <trans-unit id="161.title" xml:space="preserve">
         <source>Use Selection for Find</source>
+        <target state="translated">தேடலைப் பயன்படுத்தவும்</target>
         <note>Class = "NSMenuItem"; title = "Use Selection for Find"; ObjectID = "161";</note>
       </trans-unit>
       <trans-unit id="162.title" xml:space="preserve">
         <source>Find Previous</source>
+        <target state="translated">முந்தையதைக் கண்டறியவும்</target>
         <note>Class = "NSMenuItem"; title = "Find Previous"; ObjectID = "162";</note>
       </trans-unit>
       <trans-unit id="163.title" xml:space="preserve">
         <source>Edit</source>
+        <target state="translated">தொகு</target>
         <note>Class = "NSMenuItem"; title = "Edit"; ObjectID = "163";</note>
       </trans-unit>
       <trans-unit id="164.title" xml:space="preserve">
         <source>Clear</source>
+        <target state="translated">தெளிவு</target>
         <note>Class = "NSMenuItem"; title = "Clear"; ObjectID = "164";</note>
       </trans-unit>
       <trans-unit id="167.title" xml:space="preserve">
         <source>Find Next</source>
+        <target state="translated">அடுத்ததை தேடு</target>
         <note>Class = "NSMenuItem"; title = "Find Next"; ObjectID = "167";</note>
       </trans-unit>
       <trans-unit id="168.title" xml:space="preserve">
         <source>Find</source>
+        <target state="translated">கண்டுபிடி</target>
         <note>Class = "NSMenuItem"; title = "Find"; ObjectID = "168";</note>
       </trans-unit>
       <trans-unit id="169.title" xml:space="preserve">
         <source>Edit</source>
+        <target state="translated">தொகு</target>
         <note>Class = "NSMenu"; title = "Edit"; ObjectID = "169";</note>
       </trans-unit>
       <trans-unit id="171.title" xml:space="preserve">
         <source>Paste</source>
+        <target state="translated">ஒட்டு</target>
         <note>Class = "NSMenuItem"; title = "Paste"; ObjectID = "171";</note>
       </trans-unit>
       <trans-unit id="172.title" xml:space="preserve">
         <source>Select All</source>
+        <target state="translated">அனைத்தையும் தெரிவுசெய்</target>
         <note>Class = "NSMenuItem"; title = "Select All"; ObjectID = "172";</note>
       </trans-unit>
       <trans-unit id="173.title" xml:space="preserve">
         <source>Redo</source>
+        <target state="translated">மீண்டும்செய்</target>
         <note>Class = "NSMenuItem"; title = "Redo"; ObjectID = "173";</note>
       </trans-unit>
       <trans-unit id="184.title" xml:space="preserve">
         <source>Spelling</source>
+        <target state="translated">எழுத்துப்பிழை</target>
         <note>Class = "NSMenuItem"; title = "Spelling"; ObjectID = "184";</note>
       </trans-unit>
       <trans-unit id="185.title" xml:space="preserve">
         <source>Spelling</source>
+        <target state="translated">எழுத்துப்பிழை</target>
         <note>Class = "NSMenu"; title = "Spelling"; ObjectID = "185";</note>
       </trans-unit>
       <trans-unit id="187.title" xml:space="preserve">
         <source>Spelling...</source>
+        <target state="translated">எழுத்துப்பிழை...</target>
         <note>Class = "NSMenuItem"; title = "Spelling..."; ObjectID = "187";</note>
       </trans-unit>
       <trans-unit id="189.title" xml:space="preserve">
         <source>Check Spelling</source>
+        <target state="translated">எழுத்துப்பிழை சரிபார்க்கவும்</target>
         <note>Class = "NSMenuItem"; title = "Check Spelling"; ObjectID = "189";</note>
       </trans-unit>
       <trans-unit id="191.title" xml:space="preserve">
         <source>Check Spelling As You Type</source>
+        <target state="translated">நீங்கள் தட்டச்சு செய்யும் போது எழுத்துப்பிழை சரிபார்க்கவும்</target>
         <note>Class = "NSMenuItem"; title = "Check Spelling As You Type"; ObjectID = "191";</note>
       </trans-unit>
       <trans-unit id="196.title" xml:space="preserve">
         <source>Cuppa Preferences</source>
+        <target state="translated">கப்பா விருப்பங்கள்</target>
         <note>Class = "NSWindow"; title = "Cuppa Preferences"; ObjectID = "196";</note>
       </trans-unit>
       <trans-unit id="203.headerCell.title" xml:space="preserve">
         <source>Name</source>
+        <target state="translated">பெயர்</target>
         <note>Class = "NSTableColumn"; headerCell.title = "Name"; ObjectID = "203";</note>
       </trans-unit>
       <trans-unit id="206.headerCell.title" xml:space="preserve">
         <source>Time</source>
+        <target state="translated">நேரம்</target>
         <note>Class = "NSTableColumn"; headerCell.title = "Time"; ObjectID = "206";</note>
       </trans-unit>
       <trans-unit id="217.title" xml:space="preserve">
         <source>When Brewing is Complete...</source>
+        <target state="translated">காய்ச்சுவது முடிந்ததும்...</target>
         <note>Class = "NSBox"; title = "When Brewing is Complete..."; ObjectID = "217";</note>
       </trans-unit>
       <trans-unit id="255.title" xml:space="preserve">
         <source>User Interface Options</source>
+        <target state="translated">பயனர் இடைமுக விருப்பங்கள்</target>
         <note>Class = "NSBox"; title = "User Interface Options"; ObjectID = "255";</note>
       </trans-unit>
       <trans-unit id="278.title" xml:space="preserve">
         <source>Quick Timer</source>
+        <target state="translated">விரைவு நேரங்குறிகருவி</target>
         <note>Class = "NSWindow"; title = "Quick Timer"; ObjectID = "278";</note>
       </trans-unit>
       <trans-unit id="362.title" xml:space="preserve">
         <source>Bounce Dock icon</source>
+        <target state="translated">பவுன்ச் டாக் படவுரு</target>
         <note>Class = "NSButtonCell"; title = "Bounce Dock icon"; ObjectID = "362";</note>
       </trans-unit>
       <trans-unit id="363.title" xml:space="preserve">
         <source>Play sound</source>
+        <target state="translated">ஒலியை இயக்கவும்</target>
         <note>Class = "NSButtonCell"; title = "Play sound"; ObjectID = "363";</note>
       </trans-unit>
       <trans-unit id="364.title" xml:space="preserve">
         <source>Show "Brewing Complete" alert box</source>
+        <target state="translated">"புரூயிங் கம்ப்ளீட்" முன்னறிவிப்பு பெட்டியைக் காட்டு</target>
         <note>Class = "NSButtonCell"; title = "Show \"Brewing Complete\" alert box"; ObjectID = "364";</note>
       </trans-unit>
       <trans-unit id="365.title" xml:space="preserve">
         <source>Notify via Notification Center</source>
+        <target state="translated">அறிவிப்பு நடுவண் மூலம் தெரிவிக்கவும்</target>
         <note>Class = "NSButtonCell"; title = "Notify via Notification Center"; ObjectID = "365";</note>
       </trans-unit>
       <trans-unit id="368.title" xml:space="preserve">
         <source>Show countdown timer on Dock icon</source>
+        <target state="translated">கவுண்டவுன் டைமரை டாக் படவுரு பேட்சாகக் காட்டு</target>
         <note>Class = "NSButtonCell"; title = "Show countdown timer on Dock icon"; ObjectID = "368";</note>
       </trans-unit>
       <trans-unit id="369.title" xml:space="preserve">
         <source>Include steep times in menus</source>
+        <target state="translated">பட்டியலில் செங்குத்தான நேரங்களைச் சேர்க்கவும்</target>
         <note>Class = "NSButtonCell"; title = "Include steep times in menus"; ObjectID = "369";</note>
       </trans-unit>
       <trans-unit id="370.title" xml:space="preserve">
         <source>Start</source>
+        <target state="translated">தொடங்கு</target>
         <note>Class = "NSButtonCell"; title = "Start"; ObjectID = "370";</note>
       </trans-unit>
       <trans-unit id="371.title" xml:space="preserve">
@@ -207,6 +253,7 @@
       </trans-unit>
       <trans-unit id="372.title" xml:space="preserve">
         <source>Enter a time in minutes:seconds format, or in seconds.</source>
+        <target state="translated">நிமிடங்களில் நேரத்தை உள்ளிடவும்:வினாடிகள் வடிவம் அல்லது வினாடிகளில்.</target>
         <note>Class = "NSTextFieldCell"; title = "Enter a time in minutes:seconds format, or in seconds."; ObjectID = "372";</note>
       </trans-unit>
       <trans-unit id="373.title" xml:space="preserve">
@@ -223,45 +270,62 @@
       </trans-unit>
       <trans-unit id="446.label" xml:space="preserve">
         <source>Beverage List</source>
+        <target state="translated">பானங்களின் பட்டியல்</target>
         <note>Class = "NSTabViewItem"; label = "Beverage List"; ObjectID = "446";</note>
       </trans-unit>
       <trans-unit id="447.label" xml:space="preserve">
         <source>Options</source>
+        <target state="translated">விருப்பங்கள்</target>
         <note>Class = "NSTabViewItem"; label = "Options"; ObjectID = "447";</note>
       </trans-unit>
       <trans-unit id="453.title" xml:space="preserve">
         <source>Delete Selected Beverage</source>
+        <target state="translated">தேர்ந்தெடுக்கப்பட்ட பானத்தை நீக்கு</target>
         <note>Class = "NSButtonCell"; title = "Delete Selected Beverage"; ObjectID = "453";</note>
       </trans-unit>
       <trans-unit id="455.title" xml:space="preserve">
         <source>Add New Beverage</source>
+        <target state="translated">புதிய பானத்தைச் சேர்க்கவும்</target>
         <note>Class = "NSButtonCell"; title = "Add New Beverage"; ObjectID = "455";</note>
       </trans-unit>
       <trans-unit id="457.title" xml:space="preserve">
         <source>To add a beverage to Cuppa's database, click "Add New Beverage".  Then edit the name and steep time of the New Beverage entry that appears at the top of the list.</source>
+        <target state="translated">கப்பாவின் தரவுத்தளத்தில் ஒரு பானத்தைச் சேர்க்க, "புதிய பானத்தைச் சேர்" என்பதைக் சொடுக்கு செய்யவும். பின்னர் பட்டியலின் மேலே தோன்றும் புதிய பான உள்ளீட்டின் பெயரையும் செங்குத்தான நேரத்தையும் திருத்தவும்.</target>
         <note>Class = "NSTextFieldCell"; title = "To add a beverage to Cuppa's database, click \"Add New Beverage\".  Then edit the name and steep time of the New Beverage entry that appears at the top of the list."; ObjectID = "457";</note>
       </trans-unit>
       <trans-unit id="471.title" xml:space="preserve">
         <source>Find Cuppa in the App Store...</source>
+        <target state="translated">ஆப் ச்டோரில் கப்பாவைக் கண்டுபிடி...</target>
         <note>Class = "NSMenuItem"; title = "Find Cuppa in the App Store..."; ObjectID = "471";</note>
       </trans-unit>
       <trans-unit id="LAY-qA-dcS.title" xml:space="preserve">
         <source>Test Notification</source>
+        <target state="translated">சோதனை அறிவிப்பு</target>
         <note>Class = "NSButtonCell"; title = "Test Notification"; ObjectID = "LAY-qA-dcS";</note>
       </trans-unit>
       <trans-unit id="fku-RV-THJ.title" xml:space="preserve">
         <source>Auto-start first beverage timer at launch</source>
+        <target state="translated">துவக்கத்தில் முதல் பானம் டைமரை தானாகத் தொடங்கவும்</target>
         <note>Class = "NSButtonCell"; title = "Auto-start first beverage timer at launch"; ObjectID = "fku-RV-THJ";</note>
       </trans-unit>
       <trans-unit id="gbr-1q-BI3.title" xml:space="preserve">
         <source>Speak alert</source>
+        <target state="translated">எச்சரிக்கையாக பேசுங்கள்</target>
         <note>Class = "NSButtonCell"; title = "Speak alert"; ObjectID = "gbr-1q-BI3";</note>
+      </trans-unit>
+      <trans-unit id="Og3-wg-ENb.title" xml:space="preserve">
+        <source>Table View Cell</source>
+        <target state="translated">அட்டவணை காட்சி செல்</target>
+      </trans-unit>
+      <trans-unit id="jFs-x2-NcI.title" xml:space="preserve">
+        <source>Text Cell</source>
+        <target state="translated">உரை செல்</target>
       </trans-unit>
     </body>
   </file>
   <file original="en.lproj/InfoPlist.strings" source-language="en" target-language="ta" datatype="plaintext">
     <header>
-      <tool tool-id="com.apple.dt.xcode" tool-name="Xcode" tool-version="15.1" build-num="15C65"></tool>
+      <tool tool-id="com.apple.dt.xcode" tool-name="Xcode" tool-version="15.1" build-num="15C65"/>
     </header>
     <body>
       <trans-unit id="CFBundleGetInfoString" xml:space="preserve">
@@ -270,122 +334,152 @@
       </trans-unit>
       <trans-unit id="CFBundleHelpBookName" xml:space="preserve">
         <source>Cuppa Help</source>
-        <note></note>
+        <target state="translated">கப்பா உதவி</target>
+        <note/>
       </trans-unit>
       <trans-unit id="CFBundleName" xml:space="preserve">
         <source>Cuppa</source>
         <note>Localized versions of Info.plist keys</note>
       </trans-unit>
       <trans-unit id="NSHumanReadableCopyright" xml:space="preserve">
-        <source>Copyright © 2005-2024 Nathan Cosgray.
-
-Cuppa uses Weblate for translations.</source>
+        <source>Copyright © 2005-2026 Nathan Cosgray.</source>
+        <target state="translated">பதிப்புரிமை © 2005-2026 நாதன் காச்க்ரே.</target>
         <note>Copyright (human-readable)</note>
       </trans-unit>
     </body>
   </file>
   <file original="en.lproj/Localizable.strings" source-language="en" target-language="ta" datatype="plaintext">
     <header>
-      <tool tool-id="com.apple.dt.xcode" tool-name="Xcode" tool-version="15.1" build-num="15C65"></tool>
+      <tool tool-id="com.apple.dt.xcode" tool-name="Xcode" tool-version="15.1" build-num="15C65"/>
     </header>
     <body>
       <trans-unit id="%@ is now ready!" xml:space="preserve">
         <source>%@ is now ready!</source>
+        <target state="translated">%@ இப்போது தயாராக உள்ளது!</target>
         <note>No comment provided by engineer.</note>
       </trans-unit>
       <trans-unit id="Beverages" xml:space="preserve">
         <source>Beverages</source>
+        <target state="translated">பானங்கள்</target>
         <note>No comment provided by engineer.</note>
       </trans-unit>
       <trans-unit id="Blackcurrant Tea" xml:space="preserve">
         <source>Blackcurrant Tea</source>
+        <target state="translated">கருப்பட்டி தேநீர்</target>
         <note>No comment provided by engineer.</note>
       </trans-unit>
       <trans-unit id="Brewing complete..." xml:space="preserve">
         <source>Brewing complete...</source>
+        <target state="translated">காய்ச்சுதல் முடிந்தது...</target>
         <note>No comment provided by engineer.</note>
       </trans-unit>
       <trans-unit id="Cancel" xml:space="preserve">
         <source>Cancel</source>
+        <target state="translated">ரத்துசெய்</target>
         <note>No comment provided by engineer.</note>
       </trans-unit>
       <trans-unit id="Chamomile" xml:space="preserve">
         <source>Chamomile</source>
+        <target state="translated">கெமோமில்</target>
         <note>No comment provided by engineer.</note>
       </trans-unit>
       <trans-unit id="Check for Updates..." xml:space="preserve">
         <source>Check for Updates...</source>
+        <target state="translated">புதுப்பிப்புகளைச் சரிபார்க்கவும்...</target>
         <note>No comment provided by engineer.</note>
       </trans-unit>
       <trans-unit id="Earl Grey" xml:space="preserve">
         <source>Earl Grey</source>
+        <target state="translated">ஏர்ல் கிரே</target>
         <note>No comment provided by engineer.</note>
       </trans-unit>
       <trans-unit id="English Breakfast" xml:space="preserve">
         <source>English Breakfast</source>
+        <target state="translated">ஆங்கில காலை உணவு</target>
         <note>No comment provided by engineer.</note>
       </trans-unit>
       <trans-unit id="Green Tea" xml:space="preserve">
         <source>Green Tea</source>
+        <target state="translated">பச்சை தேயிலை</target>
         <note>No comment provided by engineer.</note>
       </trans-unit>
       <trans-unit id="Jasmine Green Tea" xml:space="preserve">
         <source>Jasmine Green Tea</source>
+        <target state="translated">சாச்மின் கிரீன் டீ</target>
         <note>No comment provided by engineer.</note>
       </trans-unit>
       <trans-unit id="Libby's Mint Tea" xml:space="preserve">
         <source>Libby's Mint Tea</source>
+        <target state="translated">லிபியின் புதினா தேநீர்</target>
         <note>No comment provided by engineer.</note>
       </trans-unit>
       <trans-unit id="New Beverage" xml:space="preserve">
         <source>New Beverage</source>
+        <target state="translated">புதிய பானம்</target>
         <note>No comment provided by engineer.</note>
       </trans-unit>
       <trans-unit id="No" xml:space="preserve">
         <source>No</source>
+        <target state="translated">இல்லை</target>
         <note>No comment provided by engineer.</note>
       </trans-unit>
       <trans-unit id="OK" xml:space="preserve">
         <source>OK</source>
+        <target state="translated">சரி</target>
         <note>No comment provided by engineer.</note>
       </trans-unit>
       <trans-unit id="Oolong Tea" xml:space="preserve">
         <source>Oolong Tea</source>
+        <target state="translated">ஊலாங் தேநீர்</target>
         <note>No comment provided by engineer.</note>
       </trans-unit>
       <trans-unit id="Preferences..." xml:space="preserve">
         <source>Preferences...</source>
+        <target state="translated">விருப்பத்தேர்வுகள்...</target>
         <note>No comment provided by engineer.</note>
       </trans-unit>
       <trans-unit id="Quick Timer..." xml:space="preserve">
         <source>Quick Timer...</source>
+        <target state="translated">விரைவு டைமர்...</target>
         <note>No comment provided by engineer.</note>
       </trans-unit>
       <trans-unit id="Quit Cuppa" xml:space="preserve">
         <source>Quit Cuppa</source>
+        <target state="translated">கப்பாவை விடுங்கள்</target>
         <note>No comment provided by engineer.</note>
       </trans-unit>
       <trans-unit id="Rooibos" xml:space="preserve">
         <source>Rooibos</source>
+        <target state="translated">ரூயிபோச்</target>
         <note>No comment provided by engineer.</note>
       </trans-unit>
       <trans-unit id="The Cuppa timer is still active for another %s.&#10;&#10;Do you really want to quit?" xml:space="preserve">
         <source>The Cuppa timer is still active for another %s.
 
 Do you really want to quit?</source>
+        <target state="translated">மற்றொரு %sக்கு கப்பா நேரங்குறிகருவி இன்னும் செயலில் உள்ளது. 
+
+நீங்கள் உண்மையிலேயே வெளியேற விரும்புகிறீர்களா?</target>
         <note>No comment provided by engineer.</note>
       </trans-unit>
       <trans-unit id="There is an active timer. Cancel and start a new timer?" xml:space="preserve">
         <source>There is an active timer. Cancel and start a new timer?</source>
+        <target state="translated">செயலில் உள்ள நேரங்குறிகருவி உள்ளது. ரத்துசெய்து புதிய டைமரைத் தொடங்கவா?</target>
         <note>No comment provided by engineer.</note>
       </trans-unit>
       <trans-unit id="Warning!" xml:space="preserve">
         <source>Warning!</source>
+        <target state="translated">எச்சரிக்கை!</target>
         <note>No comment provided by engineer.</note>
       </trans-unit>
       <trans-unit id="Yes" xml:space="preserve">
         <source>Yes</source>
+        <target state="translated">ஆம்</target>
         <note>No comment provided by engineer.</note>
+      </trans-unit>
+      <trans-unit id="Settings..." xml:space="preserve">
+        <source>Settings...</source>
+        <target state="translated">அமைப்புகள்...</target>
       </trans-unit>
     </body>
   </file>
