@@ -97,7 +97,7 @@
       </trans-unit>
       <trans-unit id="158.title" xml:space="preserve">
         <source>Undo</source>
-        <target>Скасувати</target>
+        <target state="translated">Відмінити</target>
         <note>Class = "NSMenuItem"; title = "Undo"; ObjectID = "158";</note>
       </trans-unit>
       <trans-unit id="159.title" xml:space="preserve">
@@ -307,6 +307,7 @@
       </trans-unit>
       <trans-unit id="Og3-wg-ENb.title" xml:space="preserve">
         <source>Table View Cell</source>
+        <target state="translated">Табличний Вигляд Комірки</target>
         <note>Class = "NSTextFieldCell"; title = "Table View Cell"; ObjectID = "Og3-wg-ENb";</note>
       </trans-unit>
       <trans-unit id="fku-RV-THJ.title" xml:space="preserve">
@@ -321,6 +322,7 @@
       </trans-unit>
       <trans-unit id="jFs-x2-NcI.title" xml:space="preserve">
         <source>Text Cell</source>
+        <target state="translated">Текстова Комірка</target>
         <note>Class = "NSTextFieldCell"; title = "Text Cell"; ObjectID = "jFs-x2-NcI";</note>
       </trans-unit>
     </body>
@@ -428,12 +430,12 @@
       </trans-unit>
       <trans-unit id="OK" xml:space="preserve">
         <source>OK</source>
-        <target>Добре</target>
+        <target state="translated">OK</target>
         <note>No comment provided by engineer.</note>
       </trans-unit>
       <trans-unit id="Oolong Tea" xml:space="preserve">
         <source>Oolong Tea</source>
-        <target>Чай Улун</target>
+        <target state="translated">Улун Чай</target>
         <note>No comment provided by engineer.</note>
       </trans-unit>
       <trans-unit id="Preferences..." xml:space="preserve">
@@ -458,6 +460,7 @@
       </trans-unit>
       <trans-unit id="Settings..." xml:space="preserve">
         <source>Settings...</source>
+        <target state="translated">Налаштування...</target>
         <note>No comment provided by engineer.</note>
       </trans-unit>
       <trans-unit id="The Cuppa timer is still active for another %s.&#10;&#10;Do you really want to quit?" xml:space="preserve">
@@ -471,7 +474,7 @@ Do you really want to quit?</source>
       </trans-unit>
       <trans-unit id="There is an active timer. Cancel and start a new timer?" xml:space="preserve">
         <source>There is an active timer. Cancel and start a new timer?</source>
-        <target>Є активний таймер. Скасувати і запустити новий таймер?</target>
+        <target state="translated">В наявності активний таймер. Скасувати і запустити новий таймер?</target>
         <note>No comment provided by engineer.</note>
       </trans-unit>
       <trans-unit id="Warning!" xml:space="preserve">
